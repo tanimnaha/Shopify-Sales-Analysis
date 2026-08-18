@@ -12,6 +12,8 @@ An interactive **Shopify Sales Analytics Dashboard built in Tableau** to analyze
 | **Average Order Value (AOV)** | **$618.89** |
 | **Repeat Purchase Rate** | **46.0%** |
 
+![Dashboard](Shopify_Sales_Analysis_Tanim_Naha.png)
+
 ## 🎯 Objectives
 
 The project focuses on questions such as:
